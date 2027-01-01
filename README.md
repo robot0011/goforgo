@@ -4,6 +4,8 @@ My progress through [GoForGo](https://github.com/stonecharioteer/goforgo), a set
 
 The exercises and solutions come from the GoForGo project by [stonecharioteer](https://github.com/stonecharioteer). My own work is the edits to the files in `exercises/`.
 
+The original README states that GoForGo is under the [MIT License](https://opensource.org/licenses/MIT).
+
 | Path | Contents |
 |---|---|
 | `exercises/` | Exercises by topic, from `01_basics` onwards |
